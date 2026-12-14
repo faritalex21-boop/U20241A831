@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Activa Sport</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="logo">Activa Sport</div>
+  <div class="slogan">“El deporte es salud”</div>
+  <div class="user"><span>♙</span><span class="count">3</span></div>
+  <button class="hamb" aria-label="Menú">☰</button>
+</header>
+<nav class="tabs">
+  <button class="tab active" data-view="discapacidad">Usuarios con discapacidad</button>
+  <button class="tab" data-view="experiencia">Usuarios con experiencia</button>
+  <button class="tab" data-view="nuevo">Usuarios nuevos</button>
+</nav>
+
+<main>
+<section class="screen active" id="discapacidad">
+  <div class="screen-title"><h1>Activa Sport</h1><span class="welcome">¡Bienvenido!</span></div>
+  <div class="filter-row"><button class="filter active">Buscar en discapacidad</button><button class="filter">Buscar en experiencias</button><button class="filter">Buscar niveles</button></div>
+  <div class="layout">
+    <aside class="side-card">
+      <h2>Opciones:</h2>
+      <div class="mini-option"><b>♿ Canchas disponibles</b><p>Conoce las instalaciones y sus condiciones de accesibilidad.</p></div>
+      <div class="mini-option"><b>🤝 Conoce a más amigos</b><p>Encuentra actividades para compartir con otras personas.</p></div>
+      <div class="mini-option"><b>📋 Planes de entrenamiento</b><p>Consulta alternativas deportivas adaptables.</p></div>
+    </aside>
+    <section class="main-card">
+      <h2>Encuentra actividades deportivas</h2>
+      <p class="muted">Selecciona una opción para conocer más información.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="symbol">♿</div><h3>Canchas disponibles</h3><p>Información sobre acceso, rampas y servicios disponibles.</p><button class="action">Ver canchas</button></article>
+        <article class="feature"><div class="symbol">🤝</div><h3>Conoce a más amigos</h3><p>Actividades grupales y encuentros deportivos inclusivos.</p><button class="action">Ver actividades</button></article>
+        <article class="feature"><div class="symbol">🏅</div><h3>Planes de entrenamiento</h3><p>Opciones generales según tus intereses y preferencias.</p><button class="action">Ver planes</button></article>
+      </div>
+      <div class="notice">Recuerda verificar las condiciones de accesibilidad con cada establecimiento antes de asistir.</div>
+    </section>
+  </div>
+</section>
+
+<section class="screen" id="experiencia">
+  <div class="screen-title"><h1>Activa Sport</h1><span class="welcome">“El deporte es salud”</span></div>
+  <div class="filter-row"><button class="filter">Buscar en discapacidad</button><button class="filter active">Buscar en experiencias</button><button class="filter">Buscar niveles</button></div>
+  <div class="layout">
+    <aside class="side-card">
+      <h2>Campeonatos disponibles</h2>
+      <div class="match"><b>Cancha 1</b><span>⚽</span><small>Fútbol</small></div>
+      <div class="match"><b>Cancha 2</b><span>🏀</span><small>Básquet</small></div>
+      <div class="match"><b>Campeonatos</b><span>🏆</span><small>Próximos encuentros</small></div>
+    </aside>
+    <section class="main-card">
+      <h2>El deporte es salud</h2>
+      <p class="muted">Organiza tu participación y revisa las opciones disponibles.</p>
+      <div class="experience-grid">
+        <div class="field-card"><h3>Consulta tu cancha</h3><label for="court">Selecciona cancha</label><select id="court"><option>Cancha 1</option><option>Cancha 2</option><option>Cancha 3</option><option>Cancha 4</option><option>Cancha 5</option></select><button class="action" id="checkCourt">Consultar</button><p class="feedback" id="courtFeedback" aria-live="polite"></p></div>
+        <div class="field-card"><h3>Deportes disponibles</h3><div class="sports"><span>⚽ Fútbol</span><span>🏀 Básquet</span><span>🏐 Vóley</span></div><button class="action" id="showSports">Ver deportes</button><p class="feedback" id="sportsFeedback" aria-live="polite"></p></div>
+        <div class="field-card"><h3>Campeonatos</h3><p>Revisa los campeonatos y encuentros deportivos próximos.</p><button class="action" id="showTournaments">Ver campeonatos</button><p class="feedback" id="tournamentFeedback" aria-live="polite"></p></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="screen" id="nuevo">
+  <div class="screen-title"><h1>Activa Sport</h1><span class="welcome">“El deporte es salud”</span></div>
+  <div class="filter-row"><button class="filter">Buscar en discapacidad</button><button class="filter">Buscar en experiencias</button><button class="filter active">Buscar niveles</button></div>
+  <div class="layout new-layout">
+    <aside class="side-card">
+      <h2>En personas</h2>
+      <label for="sport">Deporte</label><select id="sport"><option>Fútbol</option><option>Básquet</option><option>Vóley</option><option>Natación</option><option>Caminata</option></select>
+      <label for="activity">Actividad</label><select id="activity"><option>Recreativa</option><option>Grupal</option><option>Individual</option></select>
+      <label for="level">Nivel</label><select id="level"><option>Principiante</option><option>Intermedio</option></select>
+      <button class="action wide" id="generate">Generar recomendación</button>
+    </aside>
+    <section class="main-card">
+      <h2>“El deporte es salud”</h2>
+      <div class="ai-box">
+        <div class="ai-head"><span>✦ Asistente IA</span><span class="demo">Simulación</span></div>
+        <h3 id="aiHeading">¡Tú puedes, sigue así!</h3>
+        <p id="aiMessage">Te recomendamos comenzar con una actividad que se adapte a tus preferencias.</p>
+        <div class="ai-result" id="aiResult">Selecciona deporte, actividad y nivel para recibir una sugerencia.</div>
+        <div class="ai-actions"><button class="action" id="accept">Aceptar sugerencia</button><button class="filter" id="change">Cambiar sugerencia</button></div>
+        <p class="feedback" id="aiFeedback" aria-live="polite">Puedes aceptar o rechazar la sugerencia.</p>
+      </div>
+      <div class="lower-cards"><article><b>Recomendaciones</b><p>Conoce actividades adecuadas a tus intereses.</p></article><article><b>Progreso</b><p>Organiza tus primeros pasos y mantén tu motivación.</p></article></div>
+    </section>
+  </div>
+</section>
+</main>
+<footer><span>Activa Sport</span><span>Inicio · Actividades · Perfil</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body></html>
